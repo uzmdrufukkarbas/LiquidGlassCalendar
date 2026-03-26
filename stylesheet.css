@@ -1,0 +1,22 @@
+/* Liquid Clock Extension Styles */
+
+/* Remove default menu padding/border */
+.liquid-clock-menu .popup-menu-content {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+}
+
+.liquid-clock-menu {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+}
+
+/* Remove the arrow/triangle from popup */
+.liquid-clock-menu .popup-menu-arrow {
+    display: none;
+}

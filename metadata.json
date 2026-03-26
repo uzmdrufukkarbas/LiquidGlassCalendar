@@ -1,0 +1,8 @@
+{
+  "name": "Liquid Clock Panel",
+  "description": "macOS-style liquid glass popup with clock, date, and Do Not Disturb toggle",
+  "uuid": "liquid-clock@onee",
+  "shell-version": ["45", "46", "47"],
+  "version": 1,
+  "url": ""
+}
