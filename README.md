@@ -47,7 +47,7 @@
 
 ```bash
 # Clone into your local extensions folder
-git clone https://github.com/YOUR_USERNAME/liquid-clock-gnome.git \
+git clone https://github.com/uzmdrufukkarbas/LiquidGlassCalendar\
   ~/.local/share/gnome-shell/extensions/liquid-clock@onee
 
 # Restart GNOME Shell (X11 only)
