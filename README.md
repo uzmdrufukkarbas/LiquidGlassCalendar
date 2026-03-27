@@ -161,7 +161,7 @@ Pull requests are welcome. For major changes, please open an issue first.
 
 ## 📄 License
 
-MIT © 2025 — feel free to use, modify, and distribute.
+MIT © 2026 — feel free to use, modify, and distribute.
 
 ---
 
