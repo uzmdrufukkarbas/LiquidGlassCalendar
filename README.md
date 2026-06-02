@@ -1,4 +1,4 @@
-# 🕐 Liquid Clock Panel
+#  Liquid Clock Panel
 
 <p align="center">
   <img src="https://img.shields.io/badge/GNOME_Shell-45%20%7C%2046%20%7C%2047-blue?style=flat-square&logo=gnome&logoColor=white" />
@@ -14,7 +14,7 @@
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Liquid glass popup** — frosted, semi-transparent panel with subtle white borders and soft shadows
 - **Live clock & date** — displayed in Turkish locale on the panel (`26 Mar Per   14:29`)
@@ -26,7 +26,7 @@
 
 ---
 
-## 📸 Preview
+##  Preview
 
 > _The popup uses a frosted white glass effect that adapts to any wallpaper._
 
@@ -36,7 +36,7 @@
 
 ---
 
-## 📦 Installation
+##  Installation
 
 ### Requirements
 
@@ -83,7 +83,7 @@ liquid-clock@onee/
 
 ---
 
-## 🔧 How It Works
+##  How It Works
 
 ### Panel button
 Registers a `PanelMenu.Button` in the `right` box and moves it to `index 999` (rightmost slot) so it always appears after all system indicators.
@@ -105,7 +105,7 @@ Reads and writes `org.gnome.desktop.notifications` → `show-banners`. When `sho
 
 ---
 
-## 🌐 Compatibility
+##  Compatibility
 
 | Environment | Status |
 |---|---|
@@ -147,7 +147,7 @@ gsettings get org.gnome.desktop.notifications show-banners
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Pull requests are welcome. For major changes, please open an issue first.
 
@@ -159,7 +159,7 @@ Pull requests are welcome. For major changes, please open an issue first.
 
 ---
 
-## 📄 License
+##  License
 
 MIT © 2026 — feel free to use, modify, and distribute.
 
