@@ -72,7 +72,7 @@ gnome-extensions enable liquid-clock@onee
 
 ---
 
-## 🗂 File Structure
+##  File Structure
 
 ```
 liquid-clock@onee/
@@ -117,7 +117,7 @@ Reads and writes `org.gnome.desktop.notifications` → `show-banners`. When `sho
 
 ---
 
-## 🛠 Troubleshooting
+##  Troubleshooting
 
 **Extension not showing after install**
 ```bash
